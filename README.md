@@ -1,6 +1,6 @@
 # Hi, I'm Thobile 👋
 
-I'm a trainee data scientist at Old Mutual Insure in Cape Town, with a background in **Astrophysics and Physics**. I'm currently completing my **MSc in Astrophysics** while building practical data science skills in industry.
+I'm a trainee data scientist at Old Mutual in Cape Town, with a background in **Astrophysics and Physics**. I'm currently completing my **MSc in Astrophysics** while building practical data science skills in industry.
 
 My academic background taught me how to reason under uncertainty, work with complex datasets, and extract meaning from noise — skills I'm now applying in a corporate data science context.
 
